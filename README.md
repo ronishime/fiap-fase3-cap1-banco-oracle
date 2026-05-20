@@ -24,7 +24,7 @@ Como o projeto da Fase 2 não exportava arquivo tabular, foi desenvolvido um ger
 
 O CSV gerado é importado no Oracle SQL Developer pelo assistente nativo "Importar Dados", criando a tabela `LEITURAS_SENSORES` com 10 colunas tipadas (NUMBER, DATE, VARCHAR2). Consultas SQL exploratórias validam a importação e demonstram a operação do sistema.
 
-**Link do vídeo de demonstração:** https://youtu.be/PREENCHER_AQUI
+**Link do vídeo de demonstração:** https://youtu.be/ncOcZEHnbqY
 
 ---
 
