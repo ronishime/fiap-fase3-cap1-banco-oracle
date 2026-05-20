@@ -1,0 +1,721 @@
+id_leitura;dt_leitura;umidade_solo;ph_solo;nitrogenio;fosforo;potassio;chuva_prevista;status_bomba;motivo_decisao
+1;2026-04-01 00:00:00;58,6;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+2;2026-04-01 01:00:00;65,2;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+3;2026-04-01 02:00:00;42,7;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+4;2026-04-01 03:00:00;63,0;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+5;2026-04-01 04:00:00;66,9;5,6;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+6;2026-04-01 05:00:00;63,0;7,0;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+7;2026-04-01 06:00:00;58,1;7,4;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+8;2026-04-01 07:00:00;44,1;5,6;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+9;2026-04-01 08:00:00;51,6;5,7;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+10;2026-04-01 09:00:00;46,4;5,1;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+11;2026-04-01 10:00:00;59,8;6,5;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+12;2026-04-01 11:00:00;47,5;7,2;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+13;2026-04-01 12:00:00;53,9;5,7;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+14;2026-04-01 13:00:00;65,3;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+15;2026-04-01 14:00:00;43,2;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+16;2026-04-01 15:00:00;51,9;7,5;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+17;2026-04-01 16:00:00;59,7;5,7;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+18;2026-04-01 17:00:00;53,8;7,1;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+19;2026-04-01 18:00:00;64,6;6,0;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+20;2026-04-01 19:00:00;56,0;6,3;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+21;2026-04-01 20:00:00;64,8;4,8;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+22;2026-04-01 21:00:00;54,6;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+23;2026-04-01 22:00:00;56,3;6,2;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+24;2026-04-01 23:00:00;61,0;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+25;2026-04-02 00:00:00;55,5;5,7;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+26;2026-04-02 01:00:00;47,7;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+27;2026-04-02 02:00:00;43,8;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+28;2026-04-02 03:00:00;56,8;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+29;2026-04-02 04:00:00;53,2;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+30;2026-04-02 05:00:00;44,6;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+31;2026-04-02 06:00:00;53,7;5,7;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+32;2026-04-02 07:00:00;64,4;5,5;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+33;2026-04-02 08:00:00;66,1;5,1;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+34;2026-04-02 09:00:00;51,9;4,7;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+35;2026-04-02 10:00:00;67,9;6,1;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+36;2026-04-02 11:00:00;57,1;6,1;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+37;2026-04-02 12:00:00;64,2;6,3;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+38;2026-04-02 13:00:00;59,6;5,6;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+39;2026-04-02 14:00:00;58,1;6,0;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+40;2026-04-02 15:00:00;60,6;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+41;2026-04-02 16:00:00;61,5;5,9;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+42;2026-04-02 17:00:00;47,5;6,2;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+43;2026-04-02 18:00:00;46,1;6,7;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+44;2026-04-02 19:00:00;63,2;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+45;2026-04-02 20:00:00;44,8;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+46;2026-04-02 21:00:00;58,5;5,9;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+47;2026-04-02 22:00:00;53,0;5,5;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+48;2026-04-02 23:00:00;61,3;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+49;2026-04-03 00:00:00;55,0;6,2;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+50;2026-04-03 01:00:00;53,2;7,4;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+51;2026-04-03 02:00:00;51,4;6,6;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+52;2026-04-03 03:00:00;55,0;7,4;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+53;2026-04-03 04:00:00;55,0;6,9;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+54;2026-04-03 05:00:00;54,1;4,7;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+55;2026-04-03 06:00:00;49,6;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+56;2026-04-03 07:00:00;49,3;5,5;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+57;2026-04-03 08:00:00;52,8;6,3;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+58;2026-04-03 09:00:00;50,7;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+59;2026-04-03 10:00:00;47,3;5,4;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+60;2026-04-03 11:00:00;49,1;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+61;2026-04-03 12:00:00;49,6;5,0;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+62;2026-04-03 13:00:00;44,6;6,3;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+63;2026-04-03 14:00:00;45,1;5,5;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+64;2026-04-03 15:00:00;46,6;5,9;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+65;2026-04-03 16:00:00;46,8;5,6;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+66;2026-04-03 17:00:00;46,3;6,5;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+67;2026-04-03 18:00:00;43,6;5,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+68;2026-04-03 19:00:00;43,1;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+69;2026-04-03 20:00:00;40,1;5,6;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+70;2026-04-03 21:00:00;40,4;5,4;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+71;2026-04-03 22:00:00;44,0;7,4;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+72;2026-04-03 23:00:00;43,0;5,0;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+73;2026-04-04 00:00:00;40,1;4,9;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+74;2026-04-04 01:00:00;39,6;5,7;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+75;2026-04-04 02:00:00;38,2;5,8;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+76;2026-04-04 03:00:00;38,6;6,8;S;S;S;N;LIG;Umidade baixa, irrigacao acionada
+77;2026-04-04 04:00:00;39,0;7,2;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+78;2026-04-04 05:00:00;35,2;5,8;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+79;2026-04-04 06:00:00;35,7;5,9;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+80;2026-04-04 07:00:00;35,0;5,5;N;S;S;N;LIG;Umidade baixa, irrigacao acionada
+81;2026-04-04 08:00:00;32,3;5,7;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+82;2026-04-04 09:00:00;35,9;4,9;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+83;2026-04-04 10:00:00;32,8;6,8;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+84;2026-04-04 11:00:00;30,2;5,6;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+85;2026-04-04 12:00:00;33,7;5,2;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+86;2026-04-04 13:00:00;34,7;5,5;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+87;2026-04-04 14:00:00;30,6;5,3;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+88;2026-04-04 15:00:00;32,7;5,5;N;S;S;N;LIG;Umidade baixa, irrigacao acionada
+89;2026-04-04 16:00:00;29,2;5,8;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+90;2026-04-04 17:00:00;32,1;6,8;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+91;2026-04-04 18:00:00;27,4;6,6;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+92;2026-04-04 19:00:00;30,2;5,4;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+93;2026-04-04 20:00:00;26,8;6,2;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+94;2026-04-04 21:00:00;25,9;7,1;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+95;2026-04-04 22:00:00;27,6;6,1;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+96;2026-04-04 23:00:00;27,4;5,7;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+97;2026-04-05 00:00:00;54,3;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+98;2026-04-05 01:00:00;49,0;5,6;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+99;2026-04-05 02:00:00;61,8;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+100;2026-04-05 03:00:00;55,6;5,6;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+101;2026-04-05 04:00:00;42,4;5,7;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+102;2026-04-05 05:00:00;45,3;4,8;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+103;2026-04-05 06:00:00;46,8;6,3;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+104;2026-04-05 07:00:00;43,9;4,9;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+105;2026-04-05 08:00:00;45,1;6,9;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+106;2026-04-05 09:00:00;53,5;7,2;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+107;2026-04-05 10:00:00;66,6;5,7;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+108;2026-04-05 11:00:00;44,0;5,9;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+109;2026-04-05 12:00:00;60,4;5,3;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+110;2026-04-05 13:00:00;59,2;4,7;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+111;2026-04-05 14:00:00;43,9;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+112;2026-04-05 15:00:00;45,2;7,0;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+113;2026-04-05 16:00:00;43,0;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+114;2026-04-05 17:00:00;63,7;6,3;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+115;2026-04-05 18:00:00;43,0;5,3;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+116;2026-04-05 19:00:00;58,5;5,6;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+117;2026-04-05 20:00:00;64,3;6,1;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+118;2026-04-05 21:00:00;56,3;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+119;2026-04-05 22:00:00;55,4;7,3;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+120;2026-04-05 23:00:00;61,7;6,4;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+121;2026-04-06 00:00:00;60,2;6,3;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+122;2026-04-06 01:00:00;56,3;5,6;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+123;2026-04-06 02:00:00;45,1;5,3;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+124;2026-04-06 03:00:00;67,5;5,9;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+125;2026-04-06 04:00:00;64,9;4,7;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+126;2026-04-06 05:00:00;63,3;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+127;2026-04-06 06:00:00;45,9;5,8;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+128;2026-04-06 07:00:00;50,4;6,1;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+129;2026-04-06 08:00:00;43,1;6,9;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+130;2026-04-06 09:00:00;67,5;5,5;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+131;2026-04-06 10:00:00;64,7;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+132;2026-04-06 11:00:00;59,0;5,9;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+133;2026-04-06 12:00:00;58,9;7,4;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+134;2026-04-06 13:00:00;61,7;4,5;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+135;2026-04-06 14:00:00;61,4;5,6;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+136;2026-04-06 15:00:00;60,0;4,7;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+137;2026-04-06 16:00:00;55,8;6,1;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+138;2026-04-06 17:00:00;58,1;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+139;2026-04-06 18:00:00;48,6;6,1;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+140;2026-04-06 19:00:00;53,5;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+141;2026-04-06 20:00:00;64,0;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+142;2026-04-06 21:00:00;56,9;4,8;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+143;2026-04-06 22:00:00;59,8;5,2;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+144;2026-04-06 23:00:00;62,8;5,2;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+145;2026-04-07 00:00:00;58,2;6,9;N;S;S;S;DES;Chuva prevista, irrigacao bloqueada
+146;2026-04-07 01:00:00;56,6;5,0;N;S;S;S;DES;Chuva prevista, irrigacao bloqueada
+147;2026-04-07 02:00:00;55,8;7,5;N;S;N;S;DES;Chuva prevista, irrigacao bloqueada
+148;2026-04-07 03:00:00;54,6;6,5;S;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+149;2026-04-07 04:00:00;64,3;7,5;N;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+150;2026-04-07 05:00:00;60,8;5,9;S;N;N;S;DES;Chuva prevista, irrigacao bloqueada
+151;2026-04-07 06:00:00;56,7;6,4;S;S;N;S;DES;Chuva prevista, irrigacao bloqueada
+152;2026-04-07 07:00:00;56,2;4,5;N;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+153;2026-04-07 08:00:00;53,2;6,3;S;S;S;S;DES;Chuva prevista, irrigacao bloqueada
+154;2026-04-07 09:00:00;62,7;5,9;N;N;N;S;DES;Chuva prevista, irrigacao bloqueada
+155;2026-04-07 10:00:00;53,4;5,1;S;S;S;S;DES;Chuva prevista, irrigacao bloqueada
+156;2026-04-07 11:00:00;64,0;5,8;S;N;N;S;DES;Chuva prevista, irrigacao bloqueada
+157;2026-04-07 12:00:00;44,6;7,0;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+158;2026-04-07 13:00:00;45,2;5,3;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+159;2026-04-07 14:00:00;62,5;5,6;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+160;2026-04-07 15:00:00;47,4;6,2;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+161;2026-04-07 16:00:00;42,1;4,5;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+162;2026-04-07 17:00:00;42,7;6,1;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+163;2026-04-07 18:00:00;43,4;6,8;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+164;2026-04-07 19:00:00;44,8;6,3;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+165;2026-04-07 20:00:00;55,6;6,3;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+166;2026-04-07 21:00:00;59,8;6,2;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+167;2026-04-07 22:00:00;43,7;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+168;2026-04-07 23:00:00;55,8;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+169;2026-04-08 00:00:00;58,9;6,5;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+170;2026-04-08 01:00:00;53,8;5,6;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+171;2026-04-08 02:00:00;46,0;4,7;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+172;2026-04-08 03:00:00;63,1;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+173;2026-04-08 04:00:00;51,2;6,9;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+174;2026-04-08 05:00:00;51,1;5,7;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+175;2026-04-08 06:00:00;64,0;6,1;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+176;2026-04-08 07:00:00;67,3;6,7;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+177;2026-04-08 08:00:00;49,0;6,1;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+178;2026-04-08 09:00:00;64,6;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+179;2026-04-08 10:00:00;61,4;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+180;2026-04-08 11:00:00;62,2;5,6;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+181;2026-04-08 12:00:00;59,5;6,0;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+182;2026-04-08 13:00:00;61,6;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+183;2026-04-08 14:00:00;59,3;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+184;2026-04-08 15:00:00;47,5;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+185;2026-04-08 16:00:00;46,6;6,1;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+186;2026-04-08 17:00:00;43,9;4,5;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+187;2026-04-08 18:00:00;56,9;4,9;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+188;2026-04-08 19:00:00;58,1;6,4;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+189;2026-04-08 20:00:00;55,6;5,7;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+190;2026-04-08 21:00:00;55,3;5,9;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+191;2026-04-08 22:00:00;63,3;4,9;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+192;2026-04-08 23:00:00;59,0;6,1;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+193;2026-04-09 00:00:00;54,7;7,3;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+194;2026-04-09 01:00:00;52,3;5,9;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+195;2026-04-09 02:00:00;53,8;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+196;2026-04-09 03:00:00;55,0;7,3;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+197;2026-04-09 04:00:00;54,9;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+198;2026-04-09 05:00:00;49,8;5,6;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+199;2026-04-09 06:00:00;51,3;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+200;2026-04-09 07:00:00;48,6;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+201;2026-04-09 08:00:00;51,7;4,9;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+202;2026-04-09 09:00:00;50,3;7,2;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+203;2026-04-09 10:00:00;51,6;5,2;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+204;2026-04-09 11:00:00;49,9;6,9;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+205;2026-04-09 12:00:00;48,4;5,8;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+206;2026-04-09 13:00:00;49,6;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+207;2026-04-09 14:00:00;43,9;6,9;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+208;2026-04-09 15:00:00;43,4;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+209;2026-04-09 16:00:00;43,0;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+210;2026-04-09 17:00:00;43,1;5,2;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+211;2026-04-09 18:00:00;45,8;6,3;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+212;2026-04-09 19:00:00;42,4;6,3;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+213;2026-04-09 20:00:00;41,0;6,7;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+214;2026-04-09 21:00:00;40,6;5,4;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+215;2026-04-09 22:00:00;39,6;5,8;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+216;2026-04-09 23:00:00;39,0;4,5;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+217;2026-04-10 00:00:00;41,7;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+218;2026-04-10 01:00:00;40,6;5,5;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+219;2026-04-10 02:00:00;39,0;6,4;S;S;S;N;LIG;Umidade baixa, irrigacao acionada
+220;2026-04-10 03:00:00;37,6;4,9;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+221;2026-04-10 04:00:00;37,6;5,6;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+222;2026-04-10 05:00:00;36,4;5,5;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+223;2026-04-10 06:00:00;39,2;5,8;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+224;2026-04-10 07:00:00;34,1;6,1;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+225;2026-04-10 08:00:00;36,6;4,8;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+226;2026-04-10 09:00:00;36,0;6,1;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+227;2026-04-10 10:00:00;35,4;5,7;S;S;S;N;LIG;Umidade baixa, irrigacao acionada
+228;2026-04-10 11:00:00;35,7;6,3;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+229;2026-04-10 12:00:00;30,6;6,1;N;S;S;N;LIG;Umidade baixa, irrigacao acionada
+230;2026-04-10 13:00:00;31,1;7,4;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+231;2026-04-10 14:00:00;31,2;7,4;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+232;2026-04-10 15:00:00;32,6;5,8;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+233;2026-04-10 16:00:00;30,6;6,1;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+234;2026-04-10 17:00:00;28,5;4,8;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+235;2026-04-10 18:00:00;27,9;7,0;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+236;2026-04-10 19:00:00;25,3;6,1;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+237;2026-04-10 20:00:00;28,1;6,6;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+238;2026-04-10 21:00:00;26,3;4,9;N;S;S;N;LIG;Umidade baixa, irrigacao acionada
+239;2026-04-10 22:00:00;26,6;5,7;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+240;2026-04-10 23:00:00;28,1;5,6;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+241;2026-04-11 00:00:00;53,6;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+242;2026-04-11 01:00:00;43,7;6,2;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+243;2026-04-11 02:00:00;58,6;6,4;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+244;2026-04-11 03:00:00;42,7;5,8;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+245;2026-04-11 04:00:00;44,2;6,3;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+246;2026-04-11 05:00:00;63,4;6,3;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+247;2026-04-11 06:00:00;51,0;7,3;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+248;2026-04-11 07:00:00;65,7;5,6;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+249;2026-04-11 08:00:00;60,4;6,3;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+250;2026-04-11 09:00:00;58,5;5,6;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+251;2026-04-11 10:00:00;46,4;4,7;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+252;2026-04-11 11:00:00;56,7;4,8;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+253;2026-04-11 12:00:00;61,9;6,0;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+254;2026-04-11 13:00:00;66,9;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+255;2026-04-11 14:00:00;43,6;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+256;2026-04-11 15:00:00;60,7;7,0;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+257;2026-04-11 16:00:00;50,3;5,7;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+258;2026-04-11 17:00:00;52,0;5,4;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+259;2026-04-11 18:00:00;50,1;5,2;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+260;2026-04-11 19:00:00;66,6;6,3;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+261;2026-04-11 20:00:00;54,9;7,2;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+262;2026-04-11 21:00:00;64,9;6,6;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+263;2026-04-11 22:00:00;56,4;5,9;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+264;2026-04-11 23:00:00;59,7;6,3;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+265;2026-04-12 00:00:00;66,4;5,2;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+266;2026-04-12 01:00:00;50,7;5,9;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+267;2026-04-12 02:00:00;57,9;6,3;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+268;2026-04-12 03:00:00;63,5;6,1;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+269;2026-04-12 04:00:00;59,5;7,4;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+270;2026-04-12 05:00:00;54,3;7,4;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+271;2026-04-12 06:00:00;46,4;6,9;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+272;2026-04-12 07:00:00;66,7;5,5;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+273;2026-04-12 08:00:00;52,7;6,9;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+274;2026-04-12 09:00:00;47,4;6,0;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+275;2026-04-12 10:00:00;65,7;5,8;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+276;2026-04-12 11:00:00;60,0;5,0;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+277;2026-04-12 12:00:00;49,7;5,7;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+278;2026-04-12 13:00:00;66,3;4,9;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+279;2026-04-12 14:00:00;63,3;7,1;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+280;2026-04-12 15:00:00;53,5;5,9;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+281;2026-04-12 16:00:00;60,1;6,0;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+282;2026-04-12 17:00:00;55,8;5,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+283;2026-04-12 18:00:00;42,1;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+284;2026-04-12 19:00:00;54,4;6,3;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+285;2026-04-12 20:00:00;44,3;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+286;2026-04-12 21:00:00;46,6;4,8;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+287;2026-04-12 22:00:00;66,4;7,4;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+288;2026-04-12 23:00:00;67,6;6,3;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+289;2026-04-13 00:00:00;89,0;5,7;S;S;S;N;DES;Umidade alta, irrigacao dispensada
+290;2026-04-13 01:00:00;77,1;6,1;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+291;2026-04-13 02:00:00;75,5;7,4;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+292;2026-04-13 03:00:00;75,7;5,8;S;S;S;N;DES;Umidade alta, irrigacao dispensada
+293;2026-04-13 04:00:00;87,1;4,7;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+294;2026-04-13 05:00:00;73,2;5,7;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+295;2026-04-13 06:00:00;86,1;5,6;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+296;2026-04-13 07:00:00;76,4;5,6;N;N;S;N;DES;Umidade alta, irrigacao dispensada
+297;2026-04-13 08:00:00;83,0;5,9;N;S;S;N;DES;Umidade alta, irrigacao dispensada
+298;2026-04-13 09:00:00;87,1;4,6;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+299;2026-04-13 10:00:00;73,2;5,9;N;S;S;N;DES;Umidade alta, irrigacao dispensada
+300;2026-04-13 11:00:00;82,4;5,7;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+301;2026-04-13 12:00:00;88,2;5,9;S;S;S;N;DES;Umidade alta, irrigacao dispensada
+302;2026-04-13 13:00:00;88,1;5,4;N;N;S;N;DES;Umidade alta, irrigacao dispensada
+303;2026-04-13 14:00:00;78,9;6,3;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+304;2026-04-13 15:00:00;72,6;6,1;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+305;2026-04-13 16:00:00;80,4;4,8;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+306;2026-04-13 17:00:00;85,2;6,0;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+307;2026-04-13 18:00:00;82,6;4,8;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+308;2026-04-13 19:00:00;82,9;6,2;S;S;S;N;DES;Umidade alta, irrigacao dispensada
+309;2026-04-13 20:00:00;90,7;5,4;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+310;2026-04-13 21:00:00;72,3;5,6;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+311;2026-04-13 22:00:00;73,0;5,0;S;N;S;N;DES;Umidade alta, irrigacao dispensada
+312;2026-04-13 23:00:00;82,1;6,2;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+313;2026-04-14 00:00:00;85,5;5,7;S;N;S;N;DES;Umidade alta, irrigacao dispensada
+314;2026-04-14 01:00:00;78,0;6,3;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+315;2026-04-14 02:00:00;80,5;6,3;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+316;2026-04-14 03:00:00;78,4;5,6;S;N;S;N;DES;Umidade alta, irrigacao dispensada
+317;2026-04-14 04:00:00;89,0;6,1;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+318;2026-04-14 05:00:00;91,4;5,6;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+319;2026-04-14 06:00:00;90,4;5,3;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+320;2026-04-14 07:00:00;84,1;4,7;N;N;S;N;DES;Umidade alta, irrigacao dispensada
+321;2026-04-14 08:00:00;89,4;6,3;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+322;2026-04-14 09:00:00;74,3;4,6;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+323;2026-04-14 10:00:00;83,0;5,2;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+324;2026-04-14 11:00:00;81,9;6,3;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+325;2026-04-14 12:00:00;79,4;6,0;S;S;S;N;DES;Umidade alta, irrigacao dispensada
+326;2026-04-14 13:00:00;90,7;5,8;S;S;S;N;DES;Umidade alta, irrigacao dispensada
+327;2026-04-14 14:00:00;88,7;6,0;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+328;2026-04-14 15:00:00;91,3;4,9;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+329;2026-04-14 16:00:00;81,8;7,3;S;S;N;N;DES;Umidade alta, irrigacao dispensada
+330;2026-04-14 17:00:00;90,9;6,6;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+331;2026-04-14 18:00:00;72,2;5,8;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+332;2026-04-14 19:00:00;81,7;5,5;N;S;N;N;DES;Umidade alta, irrigacao dispensada
+333;2026-04-14 20:00:00;77,5;4,7;N;N;N;N;DES;Umidade alta, irrigacao dispensada
+334;2026-04-14 21:00:00;74,1;5,6;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+335;2026-04-14 22:00:00;77,3;5,8;S;N;N;N;DES;Umidade alta, irrigacao dispensada
+336;2026-04-14 23:00:00;76,5;6,8;N;N;S;N;DES;Umidade alta, irrigacao dispensada
+337;2026-04-15 00:00:00;51,9;5,5;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+338;2026-04-15 01:00:00;53,3;6,9;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+339;2026-04-15 02:00:00;47,5;7,2;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+340;2026-04-15 03:00:00;65,4;5,5;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+341;2026-04-15 04:00:00;57,3;6,6;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+342;2026-04-15 05:00:00;63,7;6,2;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+343;2026-04-15 06:00:00;67,7;7,0;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+344;2026-04-15 07:00:00;50,9;6,6;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+345;2026-04-15 08:00:00;67,8;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+346;2026-04-15 09:00:00;59,2;6,0;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+347;2026-04-15 10:00:00;46,0;6,8;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+348;2026-04-15 11:00:00;50,0;5,7;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+349;2026-04-15 12:00:00;56,4;5,5;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+350;2026-04-15 13:00:00;50,4;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+351;2026-04-15 14:00:00;65,5;7,1;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+352;2026-04-15 15:00:00;54,8;5,8;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+353;2026-04-15 16:00:00;48,5;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+354;2026-04-15 17:00:00;49,9;4,7;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+355;2026-04-15 18:00:00;63,2;7,1;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+356;2026-04-15 19:00:00;50,2;7,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+357;2026-04-15 20:00:00;48,3;6,2;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+358;2026-04-15 21:00:00;57,4;6,0;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+359;2026-04-15 22:00:00;60,4;5,7;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+360;2026-04-15 23:00:00;52,6;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+361;2026-04-16 00:00:00;60,8;6,3;S;S;N;S;DES;Chuva prevista, irrigacao bloqueada
+362;2026-04-16 01:00:00;63,4;6,9;S;N;N;S;DES;Chuva prevista, irrigacao bloqueada
+363;2026-04-16 02:00:00;57,8;6,1;N;S;N;S;DES;Chuva prevista, irrigacao bloqueada
+364;2026-04-16 03:00:00;45,9;7,2;N;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+365;2026-04-16 04:00:00;45,2;5,9;S;N;N;S;DES;Chuva prevista, irrigacao bloqueada
+366;2026-04-16 05:00:00;53,9;6,1;N;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+367;2026-04-16 06:00:00;45,5;5,8;N;S;N;S;DES;Chuva prevista, irrigacao bloqueada
+368;2026-04-16 07:00:00;47,8;5,9;S;S;S;S;DES;Chuva prevista, irrigacao bloqueada
+369;2026-04-16 08:00:00;53,8;5,0;N;S;N;S;DES;Chuva prevista, irrigacao bloqueada
+370;2026-04-16 09:00:00;58,0;5,5;S;S;S;S;DES;Chuva prevista, irrigacao bloqueada
+371;2026-04-16 10:00:00;56,2;4,6;S;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+372;2026-04-16 11:00:00;45,6;5,2;S;N;S;S;DES;Chuva prevista, irrigacao bloqueada
+373;2026-04-16 12:00:00;61,6;4,9;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+374;2026-04-16 13:00:00;53,9;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+375;2026-04-16 14:00:00;57,9;5,8;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+376;2026-04-16 15:00:00;60,4;6,0;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+377;2026-04-16 16:00:00;49,9;6,1;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+378;2026-04-16 17:00:00;52,0;6,0;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+379;2026-04-16 18:00:00;56,4;5,6;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+380;2026-04-16 19:00:00;51,3;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+381;2026-04-16 20:00:00;54,9;5,4;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+382;2026-04-16 21:00:00;61,8;5,7;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+383;2026-04-16 22:00:00;61,3;6,4;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+384;2026-04-16 23:00:00;51,5;5,3;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+385;2026-04-17 00:00:00;63,6;5,5;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+386;2026-04-17 01:00:00;53,4;7,1;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+387;2026-04-17 02:00:00;60,5;4,9;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+388;2026-04-17 03:00:00;51,1;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+389;2026-04-17 04:00:00;49,0;7,3;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+390;2026-04-17 05:00:00;65,9;7,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+391;2026-04-17 06:00:00;63,5;6,6;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+392;2026-04-17 07:00:00;53,8;6,4;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+393;2026-04-17 08:00:00;51,6;4,5;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+394;2026-04-17 09:00:00;53,9;4,8;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+395;2026-04-17 10:00:00;47,5;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+396;2026-04-17 11:00:00;54,6;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+397;2026-04-17 12:00:00;53,9;6,2;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+398;2026-04-17 13:00:00;47,3;5,3;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+399;2026-04-17 14:00:00;59,0;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+400;2026-04-17 15:00:00;49,9;5,3;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+401;2026-04-17 16:00:00;45,5;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+402;2026-04-17 17:00:00;67,7;5,6;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+403;2026-04-17 18:00:00;44,7;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+404;2026-04-17 19:00:00;45,5;4,7;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+405;2026-04-17 20:00:00;60,8;5,1;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+406;2026-04-17 21:00:00;44,6;6,6;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+407;2026-04-17 22:00:00;49,2;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+408;2026-04-17 23:00:00;60,0;6,5;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+409;2026-04-18 00:00:00;49,7;6,2;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+410;2026-04-18 01:00:00;55,0;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+411;2026-04-18 02:00:00;45,4;7,2;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+412;2026-04-18 03:00:00;62,0;5,6;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+413;2026-04-18 04:00:00;62,5;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+414;2026-04-18 05:00:00;44,1;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+415;2026-04-18 06:00:00;47,3;6,6;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+416;2026-04-18 07:00:00;43,7;6,9;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+417;2026-04-18 08:00:00;53,8;5,3;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+418;2026-04-18 09:00:00;60,2;6,3;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+419;2026-04-18 10:00:00;46,3;6,1;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+420;2026-04-18 11:00:00;42,8;4,8;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+421;2026-04-18 12:00:00;54,7;5,9;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+422;2026-04-18 13:00:00;52,0;6,1;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+423;2026-04-18 14:00:00;55,0;5,9;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+424;2026-04-18 15:00:00;55,0;6,2;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+425;2026-04-18 16:00:00;52,0;4,9;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+426;2026-04-18 17:00:00;50,0;7,0;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+427;2026-04-18 18:00:00;53,3;5,9;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+428;2026-04-18 19:00:00;49,4;5,2;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+429;2026-04-18 20:00:00;52,4;4,8;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+430;2026-04-18 21:00:00;51,4;7,0;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+431;2026-04-18 22:00:00;46,4;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+432;2026-04-18 23:00:00;49,4;6,2;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+433;2026-04-19 00:00:00;46,7;4,5;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+434;2026-04-19 01:00:00;47,3;6,3;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+435;2026-04-19 02:00:00;48,1;6,5;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+436;2026-04-19 03:00:00;47,3;5,6;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+437;2026-04-19 04:00:00;45,2;4,6;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+438;2026-04-19 05:00:00;45,5;6,3;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+439;2026-04-19 06:00:00;42,2;5,9;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+440;2026-04-19 07:00:00;40,3;5,9;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+441;2026-04-19 08:00:00;44,3;5,5;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+442;2026-04-19 09:00:00;43,8;6,0;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+443;2026-04-19 10:00:00;43,1;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+444;2026-04-19 11:00:00;43,1;4,8;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+445;2026-04-19 12:00:00;41,9;5,5;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+446;2026-04-19 13:00:00;37,5;6,2;S;N;S;N;LIG;Umidade baixa, irrigacao acionada
+447;2026-04-19 14:00:00;37,5;5,9;S;S;S;N;LIG;Umidade baixa, irrigacao acionada
+448;2026-04-19 15:00:00;36,3;7,3;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+449;2026-04-19 16:00:00;39,2;5,9;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+450;2026-04-19 17:00:00;36,2;5,8;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+451;2026-04-19 18:00:00;33,6;7,4;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+452;2026-04-19 19:00:00;36,6;6,2;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+453;2026-04-19 20:00:00;33,3;6,5;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+454;2026-04-19 21:00:00;34,9;6,9;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+455;2026-04-19 22:00:00;34,1;5,7;N;N;S;N;LIG;Umidade baixa, irrigacao acionada
+456;2026-04-19 23:00:00;32,0;5,6;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+457;2026-04-20 00:00:00;29,5;4,5;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+458;2026-04-20 01:00:00;30,8;6,0;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+459;2026-04-20 02:00:00;33,4;4,8;S;S;S;N;LIG;Umidade baixa, irrigacao acionada
+460;2026-04-20 03:00:00;28,4;6,3;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+461;2026-04-20 04:00:00;28,0;7,5;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+462;2026-04-20 05:00:00;27,4;6,1;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+463;2026-04-20 06:00:00;31,4;6,3;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+464;2026-04-20 07:00:00;30,7;4,7;N;S;N;N;LIG;Umidade baixa, irrigacao acionada
+465;2026-04-20 08:00:00;25,9;4,8;S;N;N;N;LIG;Umidade baixa, irrigacao acionada
+466;2026-04-20 09:00:00;29,2;5,7;S;S;S;N;LIG;Umidade baixa, irrigacao acionada
+467;2026-04-20 10:00:00;23,9;5,8;N;N;N;N;LIG;Umidade baixa, irrigacao acionada
+468;2026-04-20 11:00:00;25,6;5,9;S;S;N;N;LIG;Umidade baixa, irrigacao acionada
+469;2026-04-20 12:00:00;58,9;4,9;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+470;2026-04-20 13:00:00;66,7;5,6;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+471;2026-04-20 14:00:00;65,4;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+472;2026-04-20 15:00:00;66,5;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+473;2026-04-20 16:00:00;46,9;6,8;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+474;2026-04-20 17:00:00;43,3;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+475;2026-04-20 18:00:00;49,7;6,4;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+476;2026-04-20 19:00:00;44,1;5,1;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+477;2026-04-20 20:00:00;56,1;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+478;2026-04-20 21:00:00;54,1;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+479;2026-04-20 22:00:00;44,2;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+480;2026-04-20 23:00:00;63,9;5,2;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+481;2026-04-21 00:00:00;54,4;6,2;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+482;2026-04-21 01:00:00;62,8;6,4;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+483;2026-04-21 02:00:00;67,3;5,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+484;2026-04-21 03:00:00;58,3;5,4;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+485;2026-04-21 04:00:00;52,3;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+486;2026-04-21 05:00:00;58,2;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+487;2026-04-21 06:00:00;61,7;7,3;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+488;2026-04-21 07:00:00;50,9;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+489;2026-04-21 08:00:00;49,2;6,0;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+490;2026-04-21 09:00:00;50,6;6,1;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+491;2026-04-21 10:00:00;63,3;5,7;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+492;2026-04-21 11:00:00;64,6;6,3;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+493;2026-04-21 12:00:00;52,8;4,9;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+494;2026-04-21 13:00:00;64,5;6,4;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+495;2026-04-21 14:00:00;64,1;4,6;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+496;2026-04-21 15:00:00;53,9;7,1;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+497;2026-04-21 16:00:00;45,2;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+498;2026-04-21 17:00:00;57,3;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+499;2026-04-21 18:00:00;49,4;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+500;2026-04-21 19:00:00;58,8;5,1;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+501;2026-04-21 20:00:00;42,2;7,3;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+502;2026-04-21 21:00:00;49,9;7,2;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+503;2026-04-21 22:00:00;54,1;6,6;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+504;2026-04-21 23:00:00;63,9;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+505;2026-04-22 00:00:00;43,7;7,4;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+506;2026-04-22 01:00:00;49,8;6,1;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+507;2026-04-22 02:00:00;57,6;6,8;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+508;2026-04-22 03:00:00;52,9;5,5;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+509;2026-04-22 04:00:00;60,9;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+510;2026-04-22 05:00:00;55,2;6,9;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+511;2026-04-22 06:00:00;48,7;6,4;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+512;2026-04-22 07:00:00;51,2;5,4;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+513;2026-04-22 08:00:00;64,1;6,2;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+514;2026-04-22 09:00:00;65,1;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+515;2026-04-22 10:00:00;64,2;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+516;2026-04-22 11:00:00;53,9;6,1;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+517;2026-04-22 12:00:00;46,6;5,0;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+518;2026-04-22 13:00:00;54,7;5,2;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+519;2026-04-22 14:00:00;52,0;5,7;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+520;2026-04-22 15:00:00;63,7;6,0;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+521;2026-04-22 16:00:00;51,0;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+522;2026-04-22 17:00:00;49,8;6,1;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+523;2026-04-22 18:00:00;67,9;6,2;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+524;2026-04-22 19:00:00;65,9;5,7;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+525;2026-04-22 20:00:00;57,3;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+526;2026-04-22 21:00:00;48,7;5,5;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+527;2026-04-22 22:00:00;42,5;5,1;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+528;2026-04-22 23:00:00;60,1;5,3;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+529;2026-04-23 00:00:00;45,6;5,3;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+530;2026-04-23 01:00:00;47,2;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+531;2026-04-23 02:00:00;49,7;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+532;2026-04-23 03:00:00;42,1;6,9;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+533;2026-04-23 04:00:00;55,3;5,0;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+534;2026-04-23 05:00:00;54,1;5,6;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+535;2026-04-23 06:00:00;50,1;5,3;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+536;2026-04-23 07:00:00;46,4;5,9;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+537;2026-04-23 08:00:00;63,2;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+538;2026-04-23 09:00:00;64,1;6,9;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+539;2026-04-23 10:00:00;66,5;5,8;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+540;2026-04-23 11:00:00;46,7;5,8;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+541;2026-04-23 12:00:00;67,3;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+542;2026-04-23 13:00:00;48,8;6,1;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+543;2026-04-23 14:00:00;56,7;7,2;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+544;2026-04-23 15:00:00;59,2;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+545;2026-04-23 16:00:00;56,5;4,7;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+546;2026-04-23 17:00:00;64,6;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+547;2026-04-23 18:00:00;47,8;5,0;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+548;2026-04-23 19:00:00;64,3;5,6;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+549;2026-04-23 20:00:00;52,7;5,5;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+550;2026-04-23 21:00:00;49,9;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+551;2026-04-23 22:00:00;43,4;5,9;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+552;2026-04-23 23:00:00;59,1;5,3;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+553;2026-04-24 00:00:00;67,1;5,9;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+554;2026-04-24 01:00:00;45,7;6,4;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+555;2026-04-24 02:00:00;52,2;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+556;2026-04-24 03:00:00;66,1;6,8;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+557;2026-04-24 04:00:00;45,5;5,9;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+558;2026-04-24 05:00:00;54,6;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+559;2026-04-24 06:00:00;45,3;6,0;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+560;2026-04-24 07:00:00;67,5;7,1;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+561;2026-04-24 08:00:00;45,5;6,1;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+562;2026-04-24 09:00:00;64,4;6,7;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+563;2026-04-24 10:00:00;51,0;6,8;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+564;2026-04-24 11:00:00;50,4;5,8;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+565;2026-04-24 12:00:00;52,9;6,5;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+566;2026-04-24 13:00:00;42,7;6,0;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+567;2026-04-24 14:00:00;49,5;6,2;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+568;2026-04-24 15:00:00;42,8;5,4;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+569;2026-04-24 16:00:00;56,6;6,1;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+570;2026-04-24 17:00:00;66,1;6,3;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+571;2026-04-24 18:00:00;42,3;6,0;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+572;2026-04-24 19:00:00;65,7;6,8;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+573;2026-04-24 20:00:00;67,1;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+574;2026-04-24 21:00:00;55,4;5,8;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+575;2026-04-24 22:00:00;48,6;6,1;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+576;2026-04-24 23:00:00;43,3;7,3;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+577;2026-04-25 00:00:00;62,4;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+578;2026-04-25 01:00:00;52,8;5,6;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+579;2026-04-25 02:00:00;51,4;6,1;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+580;2026-04-25 03:00:00;67,5;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+581;2026-04-25 04:00:00;58,1;7,2;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+582;2026-04-25 05:00:00;56,0;6,2;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+583;2026-04-25 06:00:00;53,6;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+584;2026-04-25 07:00:00;46,4;7,0;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+585;2026-04-25 08:00:00;64,5;5,6;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+586;2026-04-25 09:00:00;62,2;6,8;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+587;2026-04-25 10:00:00;44,3;6,1;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+588;2026-04-25 11:00:00;48,7;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+589;2026-04-25 12:00:00;55,9;6,8;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+590;2026-04-25 13:00:00;66,1;6,1;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+591;2026-04-25 14:00:00;53,4;6,0;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+592;2026-04-25 15:00:00;52,2;7,0;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+593;2026-04-25 16:00:00;62,7;5,5;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+594;2026-04-25 17:00:00;42,1;5,9;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+595;2026-04-25 18:00:00;65,5;5,8;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+596;2026-04-25 19:00:00;47,7;4,9;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+597;2026-04-25 20:00:00;66,2;4,7;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+598;2026-04-25 21:00:00;60,9;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+599;2026-04-25 22:00:00;58,1;4,6;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+600;2026-04-25 23:00:00;56,7;5,8;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+601;2026-04-26 00:00:00;47,8;5,4;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+602;2026-04-26 01:00:00;54,0;5,7;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+603;2026-04-26 02:00:00;63,9;4,7;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+604;2026-04-26 03:00:00;44,0;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+605;2026-04-26 04:00:00;57,3;7,3;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+606;2026-04-26 05:00:00;51,5;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+607;2026-04-26 06:00:00;55,3;5,9;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+608;2026-04-26 07:00:00;58,0;5,9;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+609;2026-04-26 08:00:00;59,1;7,2;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+610;2026-04-26 09:00:00;43,6;5,5;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+611;2026-04-26 10:00:00;54,2;5,5;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+612;2026-04-26 11:00:00;55,6;6,5;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+613;2026-04-26 12:00:00;51,5;6,7;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+614;2026-04-26 13:00:00;51,2;4,6;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+615;2026-04-26 14:00:00;46,3;6,0;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+616;2026-04-26 15:00:00;60,6;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+617;2026-04-26 16:00:00;54,4;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+618;2026-04-26 17:00:00;56,9;6,0;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+619;2026-04-26 18:00:00;48,7;6,3;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+620;2026-04-26 19:00:00;60,7;4,9;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+621;2026-04-26 20:00:00;46,4;6,9;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+622;2026-04-26 21:00:00;48,9;5,1;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+623;2026-04-26 22:00:00;44,8;6,2;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+624;2026-04-26 23:00:00;44,5;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+625;2026-04-27 00:00:00;45,1;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+626;2026-04-27 01:00:00;62,1;6,6;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+627;2026-04-27 02:00:00;62,9;5,2;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+628;2026-04-27 03:00:00;44,5;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+629;2026-04-27 04:00:00;64,8;5,7;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+630;2026-04-27 05:00:00;45,1;6,0;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+631;2026-04-27 06:00:00;46,0;5,4;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+632;2026-04-27 07:00:00;59,7;5,3;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+633;2026-04-27 08:00:00;48,6;5,8;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+634;2026-04-27 09:00:00;59,1;5,3;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+635;2026-04-27 10:00:00;50,8;6,1;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+636;2026-04-27 11:00:00;42,1;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+637;2026-04-27 12:00:00;47,8;5,5;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+638;2026-04-27 13:00:00;55,5;7,0;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+639;2026-04-27 14:00:00;47,2;6,5;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+640;2026-04-27 15:00:00;48,0;5,5;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+641;2026-04-27 16:00:00;67,9;5,1;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+642;2026-04-27 17:00:00;43,8;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+643;2026-04-27 18:00:00;67,0;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+644;2026-04-27 19:00:00;48,8;5,6;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+645;2026-04-27 20:00:00;62,9;7,4;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+646;2026-04-27 21:00:00;56,6;7,0;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+647;2026-04-27 22:00:00;42,7;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+648;2026-04-27 23:00:00;48,0;6,3;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+649;2026-04-28 00:00:00;48,5;6,0;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+650;2026-04-28 01:00:00;54,4;6,2;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+651;2026-04-28 02:00:00;65,7;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+652;2026-04-28 03:00:00;47,3;6,0;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+653;2026-04-28 04:00:00;59,6;6,8;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+654;2026-04-28 05:00:00;58,1;6,3;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+655;2026-04-28 06:00:00;67,6;4,6;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+656;2026-04-28 07:00:00;54,4;5,9;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+657;2026-04-28 08:00:00;67,4;5,3;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+658;2026-04-28 09:00:00;50,5;5,2;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+659;2026-04-28 10:00:00;51,5;5,7;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+660;2026-04-28 11:00:00;49,3;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+661;2026-04-28 12:00:00;49,0;5,8;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+662;2026-04-28 13:00:00;45,9;5,1;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+663;2026-04-28 14:00:00;60,7;5,2;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+664;2026-04-28 15:00:00;43,6;5,2;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+665;2026-04-28 16:00:00;56,6;4,5;S;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+666;2026-04-28 17:00:00;47,2;6,0;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+667;2026-04-28 18:00:00;59,5;6,1;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+668;2026-04-28 19:00:00;58,4;5,6;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+669;2026-04-28 20:00:00;56,9;4,9;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+670;2026-04-28 21:00:00;49,0;5,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+671;2026-04-28 22:00:00;67,1;5,6;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+672;2026-04-28 23:00:00;66,5;4,9;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+673;2026-04-29 00:00:00;56,3;5,8;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+674;2026-04-29 01:00:00;46,0;6,5;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+675;2026-04-29 02:00:00;45,4;5,3;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+676;2026-04-29 03:00:00;67,3;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+677;2026-04-29 04:00:00;46,6;6,0;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+678;2026-04-29 05:00:00;58,6;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+679;2026-04-29 06:00:00;51,5;5,7;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+680;2026-04-29 07:00:00;50,9;5,5;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+681;2026-04-29 08:00:00;42,2;5,7;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+682;2026-04-29 09:00:00;52,7;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+683;2026-04-29 10:00:00;51,8;5,8;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+684;2026-04-29 11:00:00;63,0;5,3;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+685;2026-04-29 12:00:00;46,7;6,0;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+686;2026-04-29 13:00:00;46,9;5,5;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+687;2026-04-29 14:00:00;49,0;6,5;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+688;2026-04-29 15:00:00;50,1;6,6;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+689;2026-04-29 16:00:00;66,7;6,1;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+690;2026-04-29 17:00:00;63,9;6,4;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+691;2026-04-29 18:00:00;53,5;5,1;N;N;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+692;2026-04-29 19:00:00;54,3;5,0;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+693;2026-04-29 20:00:00;55,5;6,0;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+694;2026-04-29 21:00:00;47,7;6,0;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+695;2026-04-29 22:00:00;45,1;4,8;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+696;2026-04-29 23:00:00;51,7;5,6;S;N;N;N;DES;Umidade intermediaria, mas falta P e K
+697;2026-04-30 00:00:00;67,9;5,3;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+698;2026-04-30 01:00:00;48,0;7,4;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+699;2026-04-30 02:00:00;59,9;5,6;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+700;2026-04-30 03:00:00;49,7;4,9;S;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+701;2026-04-30 04:00:00;63,6;7,0;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+702;2026-04-30 05:00:00;51,5;6,0;S;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+703;2026-04-30 06:00:00;64,3;5,3;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+704;2026-04-30 07:00:00;55,6;5,9;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+705;2026-04-30 08:00:00;44,9;5,6;N;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+706;2026-04-30 09:00:00;47,3;5,6;N;N;N;N;DES;Umidade intermediaria, mas falta P e K
+707;2026-04-30 10:00:00;55,7;5,1;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+708;2026-04-30 11:00:00;47,4;6,2;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+709;2026-04-30 12:00:00;56,5;4,6;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+710;2026-04-30 13:00:00;43,1;5,7;N;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+711;2026-04-30 14:00:00;60,9;5,7;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+712;2026-04-30 15:00:00;46,7;4,9;N;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+713;2026-04-30 16:00:00;59,3;4,6;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+714;2026-04-30 17:00:00;68,0;5,8;S;N;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+715;2026-04-30 18:00:00;51,7;5,3;N;N;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+716;2026-04-30 19:00:00;61,9;4,8;S;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+717;2026-04-30 20:00:00;67,6;5,9;N;S;S;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
+718;2026-04-30 21:00:00;47,8;4,7;N;S;N;N;DES;Umidade intermediaria, pH fora da faixa ideal
+719;2026-04-30 22:00:00;56,5;4,5;S;S;S;N;DES;Umidade intermediaria, pH fora da faixa ideal
+720;2026-04-30 23:00:00;57,1;6,1;S;S;N;N;LIG;Umidade intermediaria, pH ideal e nutriente presente
